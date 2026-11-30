@@ -19,7 +19,7 @@
 
 - 💻 Developer interested in software engineering, web development, and game server development.
 - 🎮 Experienced in developing **SA-MP / open.mp** gamemodes, server systems, and plugins.
-- 🌐 Building web applications using **Next.js, React, TypeScript, and Node.js**.
+- 🌐 Building web applications and scalable APIs using **Next.js, React, NestJS, TypeScript, and Node.js**.
 - 📱 Exploring Android development with **Kotlin and Jetpack Compose**.
 - 🗄️ Working with relational databases, backend systems, and REST APIs.
 - 🌱 Currently learning more about Android development, Linux, and software architecture.
@@ -41,6 +41,7 @@
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![NestJS](https://shields.io)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
