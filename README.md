@@ -6,7 +6,8 @@
 
 📍 Bogor, Indonesia 🇮🇩
 
-[![Portfolio](https://img.shields.io/badge/Personal_Website-3498DB?style=for-the-badge)](https://achmad-portfolio-beta.vercel.app)
+[![Personal Website](https://img.shields.io/badge/Portfolio-3498DB?style=for-the-badge)](https://achmad-portfolio-beta.vercel.app)
+[![InfotourML](https://img.shields.io/badge/InfotourML-6366F1?style=for-the-badge)](https://www.infotourml.com)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/1343137479309660262)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:achmadmuhajir3007@gmail.com)
@@ -41,7 +42,7 @@
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![NestJS]([https://shields.io](https://img.shields.io/badge/-NestJs-ea2845?style=flat-square&logo=nestjs&logoColor=white))
+![NestJS](https://img.shields.io/badge/NestJS-ea2845?style=flat-square&logo=nestjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
@@ -74,6 +75,12 @@
 ---
 
 ## Featured Projects
+
+### 🌐 [InfotourML](https://www.infotourml.com)
+
+A tournament management platform featuring user authentication, tournament management, team systems, and administrative features.
+
+**Technologies:** Next.js, React, TypeScript, NestJS, Node.js, MariaDB
 
 ### 🎮 [OmpHub](https://github.com/Dayyrenn/OmpHub)
 
